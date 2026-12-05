@@ -57,9 +57,8 @@ Working on enterprise software development with a focus on **Java, Spring-based 
 
 ## Certifications
 
-### AWS
-
 **AWS Certified Developer – Associate**
+
 **AWS Certified Cloud Practitioner**
 
 **Additional Credentials**
